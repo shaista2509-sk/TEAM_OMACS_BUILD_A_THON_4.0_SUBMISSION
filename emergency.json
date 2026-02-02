@@ -1,0 +1,34 @@
+{
+  "emergency_id": 71,
+  "patient": {
+    "name": "Bobby JacksOn",
+    "age": 30,
+    "gender": "Male"
+  },
+  "predictions": [
+    {
+      "condition": "Cancer",
+      "confidence": 0.3622990846633911
+    },
+    {
+      "condition": "Diabetes",
+      "confidence": 0.3165525197982788
+    },
+    {
+      "condition": "Obesity",
+      "confidence": 0.3125266134738922
+    },
+    {
+      "condition": "Hypertension",
+      "confidence": 0.36206257343292236
+    },
+    {
+      "condition": "Asthma",
+      "confidence": 0.32632574439048767
+    }
+  ],
+  "network_slice": "emergency-19dcb084",
+  "delivery_mode": "MULTICAST",
+  "transport": "ATSC_3_ROUTE_DASH",
+  "timestamp": "2026-02-02T17:31:34.363371"
+}
